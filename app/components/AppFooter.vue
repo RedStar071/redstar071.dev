@@ -39,7 +39,7 @@
         </div>
       </div>
       <p class="mt-6 text-center font-mono text-xs text-muted">
-        © {{ year }} {{ global.name }} · built with Nuxt UI, a lot of red and a few stars
+        © {{ year }} {{ global.name }} · built with Nuxt UI, a lot of red and a few stars<span class="hidden christmas:inline"> · happy holidays</span>
       </p>
     </UContainer>
   </footer>

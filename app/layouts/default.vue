@@ -17,6 +17,7 @@
       <slot />
     </main>
     <AppFooter />
+    <ChristmasSnow />
   </div>
 </template>
 
