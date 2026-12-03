@@ -107,7 +107,7 @@
         shape="clover"
         class="[--i:11]"
       >
-        <ul class="grid grid-cols-2 gap-0.5 overflow-hidden rounded-lg sm:grid-cols-7">
+        <ul class="grid grid-cols-2 gap-0.5 overflow-hidden rounded-lg sm:grid-cols-5 lg:grid-cols-10">
           <li
             v-for="tool in page.stack.items"
             :key="tool.label"

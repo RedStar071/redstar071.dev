@@ -76,7 +76,13 @@ if (import.meta.server) {
         "Vite",
         "Vitest",
         "pnpm",
-        "Oxc"
+        "Oxc",
+        "Turborepo",
+        "Storybook",
+        "Playwright",
+        "Sentry",
+        "Better Auth",
+        "Railway"
       ],
       homeLocation: {
         "@type": "Place",

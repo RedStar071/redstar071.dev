@@ -56,5 +56,17 @@ stack:
       icon: i-simple-icons-pnpm
     - label: Oxc
       icon: i-simple-icons-oxc
+    - label: Turborepo
+      icon: i-simple-icons-turborepo
+    - label: Storybook
+      icon: i-simple-icons-storybook
+    - label: Playwright
+      icon: i-simple-icons-playwright
+    - label: Sentry
+      icon: i-simple-icons-sentry
+    - label: Better Auth
+      icon: i-simple-icons-betterauth
+    - label: Railway
+      icon: i-simple-icons-railway
 writing:
   title: latest writing
