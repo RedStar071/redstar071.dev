@@ -70,9 +70,13 @@ if (import.meta.server) {
         "discord.js",
         "Tailwind CSS",
         "Docker",
-        "Kubernetes",
         "PostgreSQL",
-        "Cloudflare"
+        "Cloudflare",
+        "Prisma",
+        "Vite",
+        "Vitest",
+        "pnpm",
+        "Oxc"
       ],
       homeLocation: {
         "@type": "Place",
