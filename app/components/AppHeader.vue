@@ -6,15 +6,18 @@
         raw
         class="group flex items-center gap-2.5 rounded-full py-1 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
       >
-        <NuxtImg
-          provider="github"
-          :src="global.avatar"
-          alt=""
-          width="32"
-          height="32"
-          densities="x1 x2"
-          class="size-8 rounded-full bg-elevated"
-        />
+        <span class="relative shrink-0">
+          <NuxtImg
+            provider="github"
+            :src="global.avatar"
+            alt=""
+            width="32"
+            height="32"
+            densities="x1 x2"
+            class="size-8 rounded-full bg-elevated"
+          />
+          <SantaHat class="absolute -top-3 -left-2 hidden w-6 -rotate-[18deg] christmas:block" />
+        </span>
         <span class="text-lg font-extrabold tracking-tight text-highlighted font-round">{{ global.name }}</span>
         <StarSticker
           variant="solid"
