@@ -19,6 +19,9 @@ trustPolicyExclude:
 
 shellEmulator: true
 
+overrides:
+  typescript: npm:typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2
+
 allowBuilds:
   "@parcel/watcher": false
   "@tailwindcss/oxide": false
