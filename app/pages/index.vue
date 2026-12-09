@@ -3,8 +3,9 @@
     <LandingProfileHero :page />
 
     <UContainer class="mt-16 flex flex-col gap-6 sm:mt-20 sm:gap-8">
+      <!-- Two columns that stack on their own, so a short card never leaves a gap next to a tall one. -->
       <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-2 lg:gap-8">
-        <div class="flex min-w-0 flex-col gap-6">
+        <div class="flex min-w-0 flex-col gap-6 lg:gap-8">
           <BentoCard
             :title="page.about.title"
             icon="i-material-symbols-waving-hand-outline-rounded"
@@ -52,9 +53,11 @@
               />
             </template>
           </BentoCard>
+
+          <LandingLastFmNowPlaying :title="page.listening.title" />
         </div>
 
-        <div class="flex min-w-0 flex-col gap-6">
+        <div class="flex min-w-0 flex-col gap-6 lg:gap-8">
           <BentoCard
             :title="page.projects.title"
             icon="i-material-symbols-deployed-code-outline-rounded"
@@ -92,13 +95,9 @@
           >
             <LandingDiscordPresence />
           </BentoCard>
+
+          <LandingSpotifyRecent :title="page.recent.title" />
         </div>
-      </div>
-
-      <div class="grid grid-cols-1 items-start gap-6 lg:grid-cols-2 lg:gap-8">
-        <LandingLastFmNowPlaying :title="page.listening.title" />
-
-        <LandingSpotifyRecent :title="page.recent.title" />
       </div>
 
       <BentoCard
