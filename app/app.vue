@@ -54,6 +54,17 @@ useSeoMeta({
 defineOgImage("Profile");
 
 if (import.meta.server) {
+  // Runs in <head> before the first paint, so festive styles never flash in or out after load.
+  useHead({
+    script: [
+      {
+        key: "season",
+        tagPosition: "head",
+        innerHTML: SEASON_SCRIPT
+      }
+    ]
+  });
+
   useSchemaOrg([
     definePerson({
       name: global.name,
