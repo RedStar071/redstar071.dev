@@ -60,6 +60,12 @@ export default defineNuxtConfig({
     // Every page is still prerendered and served as a static asset; the Worker only
     // answers what has to be live: /api/* and the README cards under /readme/*.
     preset: "cloudflare-module",
+    // The preset runs `nuxt dev` inside workerd (miniflare), which refuses to load a dependency that
+    // generates random values at module scope. The server routes use no Cloudflare bindings, so the
+    // dev server runs them in a Node worker instead; production still builds for Workers.
+    devServer: {
+      runner: "node-worker"
+    },
     // The README cards render with Takumi, whose Workers build imports its WebAssembly as a
     // module: Nitro v3 bundles WebAssembly by default, so it needs no flag.
     rolldownConfig: {
