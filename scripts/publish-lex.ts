@@ -8,7 +8,7 @@
  * Resolution also needs a DNS TXT record on the authority, which the CLI
  * prints but cannot create for you:
  *
- *   _lexicon.redstar071.dev   TXT   "did=did:plc:zyotuutsuhmy3hxck6h7cigo"
+ *   _lexicon.redstar071.dev   TXT   "did=did:plc:llznor4egbaysbayfhztxot5"
  *
  *   pnpm lex:publish                   write the records
  *   pnpm lex:publish --dry-run         list what would be written, no login
