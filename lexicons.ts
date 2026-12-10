@@ -15,6 +15,7 @@ export default defineLexicons("dev.redstar071", {
     logo: field.text({ max: 512 }).describe("Path of an image under public/, e.g. /logos/wolfstar.svg.").optional(),
     icon: field.text({ max: 128 }).describe("Icon name used when there is no logo.").optional(),
     url: field.url().describe("The project's website, if it has one.").optional(),
+    invite: field.url().describe("Where to add the bot to a Discord server, if it is a bot.").optional(),
     repo: field.url(),
     tags: field.list(field.text({ max: 64 }), { max: 16 }),
     since: field.number({ min: 1970 }),

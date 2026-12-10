@@ -3,8 +3,9 @@ description: "A multipurpose Discord bot built around moderation, with a web das
 role: maintainer
 logo: /logos/wolfstar.svg
 url: https://wolfstar.rocks
+invite: https://discord.com/oauth2/authorize?client_id=854714837388755004&permissions=534185897078&response_type=code&redirect_uri=https%3A%2F%2Fwolfstar.rocks&scope=bot%20applications.commands
 repo: https://github.com/wolfstar-project/wolfstar
-tags: [TypeScript, discord.js, Sapphire]
+tags: [TypeScript, "@wolfstar/http-framework", Sapphire]
 since: 2024
 status: active
 featured: true

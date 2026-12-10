@@ -125,6 +125,7 @@ export default defineContentConfig({
         logo: z.string().editor({ input: "media" }).optional(),
         icon: z.string().editor({ input: "icon" }).optional(),
         url: z.string().optional(),
+        invite: z.string().optional(),
         repo: z.string().nonempty(),
         tags: z.array(z.string()),
         since: z.number().int(),
