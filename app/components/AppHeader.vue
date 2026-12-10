@@ -57,6 +57,9 @@
           <li>
             <ColorModeButton />
           </li>
+          <li>
+            <SiteMenu />
+          </li>
         </ul>
       </nav>
     </UContainer>
