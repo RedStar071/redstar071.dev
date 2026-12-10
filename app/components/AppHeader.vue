@@ -16,7 +16,7 @@
             densities="x1 x2"
             class="size-8 rounded-full bg-elevated"
           />
-          <SantaHat class="absolute -top-3 -left-2 hidden w-6 -rotate-[18deg] christmas:block" />
+          <SantaHat class="absolute -top-4.5 left-1/2 hidden w-9 -translate-x-1/2 -rotate-12 christmas:block" />
         </span>
         <span class="text-lg font-extrabold tracking-tight text-highlighted font-round">{{ global.name }}</span>
         <StarSticker

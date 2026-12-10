@@ -54,7 +54,7 @@
             />
           </div>
         </div>
-        <SantaHat class="absolute -top-7 -left-5 hidden w-24 -rotate-[20deg] christmas:block sm:-top-8 sm:-left-6 sm:w-28" />
+        <SantaHat class="absolute -top-[5.25rem] left-1/2 hidden w-48 -translate-x-1/2 -rotate-12 christmas:block sm:-top-[6.25rem] sm:w-56" />
         <span
           v-if="presence"
           class="absolute right-5 bottom-5 size-7 rounded-full ring-[6px] ring-(--ui-bg) motion-safe:animate-rise sm:right-6 sm:bottom-6"
