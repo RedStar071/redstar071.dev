@@ -1,7 +1,7 @@
 title: wolfstar.rocks
 description: "The website and dashboard for WolfStar, built with Nuxt."
 role: maintainer
-icon: i-material-symbols-dashboard-outline-rounded
+logo: /logos/wolfstar-rocks.svg
 url: https://wolfstar.rocks
 repo: https://github.com/wolfstar-project/wolfstar.rocks
 tags: [Nuxt, Vue, Tailwind CSS]

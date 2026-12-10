@@ -2,9 +2,11 @@ title: Staryl
 description: "The original Star Network bot, for notifications and socials."
 role: maintainer
 logo: /logos/staryl.png
+url: https://wolfstar.rocks/staryl
+invite: https://discord.com/oauth2/authorize?client_id=1489991104672567386&permissions=19456&scope=bot%20applications.commands
 repo: https://github.com/wolfstar-project/staryl
-tags: [TypeScript, serverless]
+tags: [TypeScript, "@wolfstar/http-framework", serverless]
 since: 2024
-status: in development
-featured: false
+status: active
+featured: true
 order: 6

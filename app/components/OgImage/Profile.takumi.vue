@@ -17,7 +17,7 @@
         stroke-linejoin="round"
       />
     </svg>
-    <div :style="{ display: 'flex', flexDirection: 'column', alignItems: 'center', width: '100%' }">
+    <div :style="{ position: 'relative', display: 'flex', flexDirection: 'column', alignItems: 'center', width: '100%' }">
       <img
         :src="avatar"
         alt=""

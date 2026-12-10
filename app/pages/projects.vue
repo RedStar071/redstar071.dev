@@ -74,18 +74,33 @@
               :key="tag"
               class="rounded-full bg-elevated px-3 py-1 font-mono text-xs text-muted"
             >{{ tag }}</span>
-            <UButton
-              v-if="project.url"
-              :to="project.repo"
-              target="_blank"
-              label="source"
-              icon="i-simple-icons-github"
-              color="neutral"
-              variant="ghost"
-              size="sm"
-              class="relative z-10 ml-auto"
-              :aria-label="`${project.title} source on GitHub (opens in a new tab)`"
-            />
+            <div
+              v-if="project.invite || project.url"
+              class="relative z-10 ml-auto flex items-center gap-1"
+            >
+              <UButton
+                v-if="project.invite"
+                :to="project.invite"
+                target="_blank"
+                label="invite"
+                icon="i-simple-icons-discord"
+                color="primary"
+                variant="soft"
+                size="sm"
+                :aria-label="`Invite ${project.title} to a Discord server (opens in a new tab)`"
+              />
+              <UButton
+                v-if="project.url"
+                :to="project.repo"
+                target="_blank"
+                label="source"
+                icon="i-simple-icons-github"
+                color="neutral"
+                variant="ghost"
+                size="sm"
+                :aria-label="`${project.title} source on GitHub (opens in a new tab)`"
+              />
+            </div>
           </div>
         </article>
       </li>
