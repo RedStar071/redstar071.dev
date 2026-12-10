@@ -8,7 +8,7 @@
 export const SITE_URL = "https://redstar071.dev";
 export const ATPROTO_HANDLE = "redstar071.dev";
 /** Stable across handle and PDS changes, so it is the one value to hard-code. */
-export const ATPROTO_DID = "did:plc:zyotuutsuhmy3hxck6h7cigo";
+export const ATPROTO_DID = "did:plc:llznor4egbaysbayfhztxot5";
 
 export const COLLECTIONS = {
   publication: "site.standard.publication",
