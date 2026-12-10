@@ -15,7 +15,7 @@
 
 <script setup lang="ts">
 const colorMode = useColorMode();
-const reducedMotion = usePreferredReducedMotion();
+const { motionReduced } = useSitePreferences();
 
 const nextTheme = computed(() => (colorMode.value === "dark"
   ? "light"
@@ -26,7 +26,7 @@ function switchTheme() {
 }
 
 function startViewTransition(event: MouseEvent) {
-  if (!document.startViewTransition || reducedMotion.value === "reduce") {
+  if (!document.startViewTransition || motionReduced.value) {
     switchTheme();
     return;
   }

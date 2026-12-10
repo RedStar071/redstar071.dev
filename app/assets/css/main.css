@@ -6,6 +6,15 @@
 /* Festive decorations show only while app/utils/season.ts marks <html data-season="christmas">. */
 @custom-variant christmas (&:where([data-season="christmas"], [data-season="christmas"] *));
 
+/* Motion stops when the system asks for it or when the site menu sets <html data-motion="reduce">. */
+@custom-variant motion-safe {
+  @media (prefers-reduced-motion: no-preference) {
+    &:where(:not([data-motion="reduce"], [data-motion="reduce"] *)) {
+      @slot;
+    }
+  }
+}
+
 @theme static {
   --font-sans: "Google Sans Flex", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "Google Sans Code", ui-monospace, SFMono-Regular, monospace;
@@ -166,4 +175,15 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* The same, when the visitor turns reduced motion on in the site menu. */
+[data-motion="reduce"],
+[data-motion="reduce"] *,
+[data-motion="reduce"] *::before,
+[data-motion="reduce"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+  scroll-behavior: auto !important;
 }
