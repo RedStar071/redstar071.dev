@@ -7,14 +7,15 @@
     "dev": "nuxt dev",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare && simple-git-hooks",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
+    "lint": "oxlint && eslint .",
+    "lint:fix": "oxlint --fix && eslint . --fix",
     "typecheck": "nuxt typecheck",
     "generate": "nuxt generate",
     "deploy": "nuxt build --sync && wrangler deploy",
     "lex:gen": "lex build --lexicons ./lexicons --out ./shared/lex --clear --index-file --import-ext .ts --lib @atproto/lex-schema && node scripts/_posix-imports.ts",
     "lex:publish": "node --env-file-if-exists=.env scripts/publish-lex.ts",
-    "spotify:token": "node --env-file-if-exists=.env scripts/spotify-token.ts"
+    "spotify:token": "node --env-file-if-exists=.env scripts/spotify-token.ts",
+    "lint:type-aware": "oxlint --type-aware"
   },
   "dependencies": {
     "@atproto/lex-schema": "^0.2.11",
@@ -43,6 +44,7 @@
   "devDependencies": {
     "@antfu/eslint-config": "10.0.0",
     "@atproto/lex": "0.5.0",
+    "@cloudflare/oxlint-config": "^0.2.0",
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@nuxt/devtools": "4.2.0",
@@ -52,8 +54,10 @@
     "eslint-plugin-package-json": "1.14.0",
     "eslint-plugin-vuejs-accessibility": "2.6.3",
     "nano-staged": "1.0.2",
+    "oxlint": "^1.97.0",
     "simple-git-hooks": "2.14.0",
     "taze": "21.3.0",
+    "tsrs": "7.1.0-rc.3",
     "typescript": "npm:typescript-native-bridge@6.0.3-bridge.19.tsgo.7.0.2",
     "vue-tsc": "3.3.14",
     "wrangler": "4.166.0",
